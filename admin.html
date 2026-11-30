@@ -102,20 +102,32 @@
   -webkit-print-color-adjust: exact !important;
   print-color-adjust: exact !important;
 }
-
 @media print {
   body * { visibility: hidden; }
-  .document-container, .document-container * { visibility: visible; }
-  .document-container {position: absolute; top: 0; left: 0; width: 210mm !important; height: auto !important; min-height: 297mm !important; margin: 0 !important; box-shadow: none !important; border-radius: 0 !important;}
-  .document-header { background: white !important; color: black !important; border-bottom: 3px solid #c19a3f !important; }
-  .document-header .document-college-name, 
-  .document-header .document-arabic, 
-  .document-header .document-address, 
-  .document-header .document-title {color: black !important;}
-  .document-header .document-logo {border: 2px solid #c19a3f !important; }
-  .document-watermark, .no-print { display: none !important; }
+  .document-container,
+  .document-container * { visibility: visible; }
+  .document-container { position: relative !important; top: auto !important; left: auto !important; width: 210mm !important; height: auto !important; min-height: 0 !important; margin: 0 auto !important; box-shadow: none !important; border-radius: 0 !important; page-break-after: always; break-after: page; page-break-inside: avoid; break-inside: avoid; overflow: visible !important;}
+  .document-container:last-child,
+  .document-container:last-of-type { page-break-after: auto; break-after: auto; }
+  .document-separator { page-break-after: always; break-after: page; height: 0; margin: 0; padding: 0; }
+  .document-header { background: white !important; color: black !important; border-bottom: 3px solid #c19a3f !important;}
+  .document-header .document-college-name,
+  .document-header .document-arabic,
+  .document-header .document-address,
+  .document-header .document-title { color: black !important;}
+  .document-header .document-logo { border: 2px solid #c19a3f !important; }
+  .document-watermark,
+  .no-print,
+  .print-buttons-container,
+  .admin-nav,
+  .page-header,
+  #navbar-container,
+  #footer-container,
+  .whatsapp-float,
+  .islamic-ornament { display: none !important; }
   @page { size: A4; margin: 4mm; }
-  body { margin: 0; padding: 0; background: white; }}
+  body { margin: 0; padding: 0; background: white; }
+}
     .footer {background:linear-gradient(135deg,var(--dark-green),var(--islamic-green)); border-top:3px solid var(--islamic-gold); padding:3rem 0 1.5rem; color:white;}
     .footer-brand {font-size:1.8rem; font-weight:700; color:var(--islamic-gold); margin-bottom:1rem;}
     .social-links {display:flex; gap:12px; margin-top:1rem;}
