@@ -505,7 +505,7 @@ function buildPhotoBox(photoUrl, caption) {
 
   if (!hasPhoto) {
     return `
-      <div style="position:absolute; top:40px; right:40px; text-align:center; z-index:1;">
+      <div style="position:absolute; top:20px; right:20px; text-align:center; z-index:1;">
         <div style="width:140px; height:170px; border:2px dashed #dee2e6; border-radius:10px; overflow:hidden; background:#f8f9fa; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 8px rgba(0,0,0,0.05);">
           <div style="text-align:center; color:#adb5bd; font-size:11px;">
             <i class="fas fa-user fa-3x" style="opacity:0.4;"></i>
@@ -518,7 +518,7 @@ function buildPhotoBox(photoUrl, caption) {
   }
 
   return `
-    <div style="position:absolute; top:40px; right:40px; text-align:center; z-index:1;">
+    <div style="position:absolute; top:20px; right:20px; text-align:center; z-index:1;">
       <div style="width:140px; height:170px; border:2px solid #dee2e6; border-radius:10px; overflow:hidden; background:#f8f9fa; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 8px rgba(0,0,0,0.1);">
         <img src="${escapeHtml(photoUrl)}"
              style="max-width:100%; max-height:100%; object-fit:contain;"
@@ -543,7 +543,7 @@ function generateApplicationHtml(data) {
   <div class="document-container">
     <div class="document-watermark">APPLICATION FORM</div>
     <div class="document-header">
-      <img src="https://i.ibb.co/pjY6rhs7/IMG-20261128-074035.png" alt="College Logo" class="document-logo">
+      <img src="https://i.ibb.co/pjY6rhs7/IMG-20261128-074035.png" alt="College Logo" class="document-logo" onerror="this.style.display='none'">
       <div class="document-college-info">
         <div class="document-arabic">كلية الحافظ ممو ملا لتحفيظ القرآن</div>
         <div class="document-college-name">AL HAFIZ MAMMU MULLA COLLEGE OF THAHFEEZUL QURAN</div>
@@ -635,16 +635,16 @@ function generateApplicationHtml(data) {
 
 function generateHallticketHtml(data) {
   const studentData = data.studentData || {};
-  const photoBox = buildPhotoBox(studentData.photoUrl, 'Student Photo').replace('top:40px', 'top:20px');
+  const photoBox = buildPhotoBox(studentData.photoUrl, 'Student Photo');
   const formattedDob = formatDateToDDMMYYYY(studentData.dob || 'N/A');
-  const qrText = `Name: ${studentData.studentName || ''}, Register No: ${studentData.registerNo || ''}, DoB: ${formattedDob}, Exam Date: 15/02/2026, Venue: College Seminar Hall`;
+  const qrText = `Name: ${studentData.studentName || ''}, Register No: ${studentData.registerNo || ''}, DoB: ${formattedDob}, Exam Date: 15/02/2026, Venue: HIM Puthanpalli`;
   const qrCodeUrl = `https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=${encodeURIComponent(qrText)}`;
 
   return `
   <div class="document-container">
     <div class="document-watermark">HALL TICKET</div>
     <div class="document-header">
-      <img src="https://i.ibb.co/pjY6rhs7/IMG-20261128-074035.png" alt="College Logo" class="document-logo">
+      <img src="https://i.ibb.co/pjY6rhs7/IMG-20261128-074035.png" alt="College Logo" class="document-logo" onerror="this.style.display='none'">
       <div class="document-college-info">
         <div class="document-arabic">كلية الحافظ ممو ملا لتحفيظ القرآن</div>
         <div class="document-college-name">AL HAFIZ MAMMU MULLA COLLEGE OF THAHFEEZUL QURAN</div>
@@ -675,7 +675,7 @@ function generateHallticketHtml(data) {
         <div class="exam-details-box">
           <div class="exam-title">Examination Details</div>
           <div class="exam-info-grid">
-            <div class="exam-item"><div class="exam-label">Exam Date</div><div class="exam-value">15 February 2026</div></div>
+            <div class="exam-item"><div class="exam-label">Exam Date</div><div class="exam-value">15-02-2026</div></div>
             <div class="exam-item"><div class="exam-label">Reporting Time</div><div class="exam-value">07:30 AM</div></div>
             <div class="exam-item"><div class="exam-label">Exam Duration</div><div class="exam-value">08:00 AM - 10:00 AM</div></div>
             <div class="exam-item"><div class="exam-label">Venue</div><div class="exam-value">HIM Puthanpalli</div></div>
