@@ -506,7 +506,7 @@ function buildPhotoBox(photoUrl, caption) {
   if (!hasPhoto) {
     return `
       <div style="position:absolute; top:40px; right:40px; text-align:center; z-index:1;">
-        <div style="width:150px; height:180px; border:2px dashed #dee2e6; border-radius:10px; overflow:hidden; background:#f8f9fa; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 8px rgba(0,0,0,0.05);">
+        <div style="width:140px; height:170px; border:2px dashed #dee2e6; border-radius:10px; overflow:hidden; background:#f8f9fa; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 8px rgba(0,0,0,0.05);">
           <div style="text-align:center; color:#adb5bd; font-size:11px;">
             <i class="fas fa-user fa-3x" style="opacity:0.4;"></i>
             <div style="margin-top:6px;">No Photo</div>
@@ -519,7 +519,7 @@ function buildPhotoBox(photoUrl, caption) {
 
   return `
     <div style="position:absolute; top:40px; right:40px; text-align:center; z-index:1;">
-      <div style="width:150px; height:180px; border:2px solid #dee2e6; border-radius:10px; overflow:hidden; background:#f8f9fa; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 8px rgba(0,0,0,0.1);">
+      <div style="width:140px; height:170px; border:2px solid #dee2e6; border-radius:10px; overflow:hidden; background:#f8f9fa; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 8px rgba(0,0,0,0.1);">
         <img src="${escapeHtml(photoUrl)}"
              style="max-width:100%; max-height:100%; object-fit:contain;"
              alt="Student Photo"
