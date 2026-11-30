@@ -87,7 +87,7 @@
     .timeline-content-box:hover .timeline-date {background:linear-gradient(135deg,var(--islamic-green),var(--dark-green)); color:white; border-color:var(--islamic-gold);}
     .timeline-icon {width:50px; height:50px; border-radius:50%; background:linear-gradient(135deg,var(--islamic-green),var(--dark-green)); display:flex; align-items:center; justify-content:center; color:white; font-size:1.25rem; margin-bottom:1rem; box-shadow:0 4px 10px rgba(10,92,54,0.2);}
     .timeline-title {color:var(--islamic-green); font-size:1.3rem; font-weight:600; margin-bottom:0.75rem;}
-    .document-container {width:21cm; min-height:29.7cm; background:white; box-shadow:0 10px 30px rgba(0,0,0,0.1); border-radius:12px; overflow:hidden; margin:0 auto; position:relative;}
+    .document-container {width:21cm; min-height:29.7cm; background:white; box-shadow:0 10px 30px rgba(0,0,0,0.1); border-radius:12px; overflow:hidden; margin:0 auto 30px auto; position:relative;}
     .document-watermark {position:absolute; top:50%; left:50%; transform:translate(-50%,-50%) rotate(-45deg); font-size:60px; color:rgba(10,92,54,0.03); font-weight:bold; z-index:0; white-space:nowrap; pointer-events:none;}
     .document-header {background:linear-gradient(135deg,var(--islamic-green),var(--dark-green)); color:white; padding:20px; text-align:left; position:relative; display:flex; align-items:flex-start; justify-content:flex-start; gap:20px; border-bottom:5px solid var(--islamic-gold);}
     .document-logo {width:120px; height:120px; border-radius:50%; border:3px solid white; box-shadow:0 4px 10px rgba(0,0,0,0.2); background:white; padding:3px; flex-shrink:0;}
@@ -951,7 +951,7 @@ function generateApplicationHtml(data) {
           </div>
         ` : ''}
         <div class="document-section-title">1. Personal Information</div>
-        <div class="info-grid1" style="margin-right: ${hasValidPhoto ? '160px' : '0'};">
+        <div class="info-grid1" style="margin-right: ${hasValidPhoto ? '170px' : '0'};">
           <div class="info-item"><span class="info-label">Application Date:</span><span class="info-value">${escapeHtml(formattedSubmissionDate)}</span></div>
           <div class="info-item"><span class="info-label">Application ID:</span><span class="info-value">${escapeHtml(studentData.applicationId || 'N/A')}</span></div>
           <div class="info-item"><span class="info-label">1. Student's Name:</span><span class="info-value">${escapeHtml(studentData.studentName || 'N/A')}</span></div>
@@ -963,15 +963,15 @@ function generateApplicationHtml(data) {
           <div class="info-item"><span class="info-label">7. WhatsApp Number:</span><span class="info-value">${escapeHtml(studentData.whatsappNumber || 'N/A')}</span></div>
         </div>
         <div class="document-section-title">2. Parent/Guardian Information</div>
-        <div class="info-grid" style="margin-right: ${hasValidPhoto ? '160px' : '0'};">
+        <div class="info-grid" style="margin-right: ${hasValidPhoto ? '170px' : '0'};">
           <div class="info-item"><span class="info-label">8. Father's Name:</span><span class="info-value">${escapeHtml(studentData.fatherName || 'N/A')}</span></div>
           <div class="info-item"><span class="info-label">9. Father's Occupation:</span><span class="info-value">${escapeHtml(studentData.fatherOccupation || 'N/A')}</span></div>
           <div class="info-item"><span class="info-label">10. Guardian's Name:</span><span class="info-value">${escapeHtml(studentData.guardianName || 'N/A')}</span></div>
           <div class="info-item"><span class="info-label">11. Relationship:</span><span class="info-value">${escapeHtml(studentData.relationshipWithGuardian || 'N/A')}</span></div>
-          ${studentData.guardianReason ? `<div class="info-item"><span class="info-label">12. Reason:</span><span class="info-value">${escapeHtml(studentData.guardianReason)}</span></div>` : ''}
+          ${studentData.guardianReason ? `<div class="info-item"><span class="info-label">12. Reason if Guardian not Father:</span><span class="info-value">${escapeHtml(studentData.guardianReason)}</span></div>` : ''}
         </div>
         <div class="document-section-title">3. Educational Information</div>
-        <div class="info-grid" style="margin-right: ${hasValidPhoto ? '160px' : '0'};">
+        <div class="info-grid" style="margin-right: ${hasValidPhoto ? '170px' : '0'};">
           <div class="info-item"><span class="info-label">13. Madrasa:</span><span class="info-value">${escapeHtml(studentData.madrasa || 'N/A')}</span></div>
           <div class="info-item"><span class="info-label">Madrasa Class:</span><span class="info-value">${escapeHtml(studentData.madrasaclass || 'N/A')}</span></div>
           <div class="info-item"><span class="info-label">14. School:</span><span class="info-value">${escapeHtml(studentData.school || 'N/A')}</span></div>
@@ -979,7 +979,7 @@ function generateApplicationHtml(data) {
           <div class="info-item"><span class="info-label">15. Previous Study:</span><span class="info-value">${escapeHtml(studentData.previousStudy || 'No')}</span></div>
         </div>
         ${studentData.previousStudy === 'Yes' ? `
-          <div class="info-grid" style="margin-right: ${hasValidPhoto ? '160px' : '0'};">
+          <div class="info-grid" style="margin-right: ${hasValidPhoto ? '170px' : '0'};">
             ${studentData.previousInstitution ? `<div class="info-item"><span class="info-label">Previous Institution:</span><span class="info-value">${escapeHtml(studentData.previousInstitution)}</span></div>` : ''}
             ${studentData.studyDuration ? `<div class="info-item"><span class="info-label">Duration:</span><span class="info-value">${escapeHtml(studentData.studyDuration)}</span></div>` : ''}
             ${studentData.juzCount ? `<div class="info-item"><span class="info-label">Juz Count:</span><span class="info-value">${escapeHtml(studentData.juzCount)}</span></div>` : ''}
@@ -988,7 +988,7 @@ function generateApplicationHtml(data) {
           </div>
         ` : ''}
         <div class="document-section-title">4. Medical & Identification</div>
-        <div class="info-grid" style="margin-right: ${hasValidPhoto ? '160px' : '0'};">
+        <div class="info-grid" style="margin-right: ${hasValidPhoto ? '170px' : '0'};">
           <div class="info-item"><span class="info-label">16. ID Mark:</span><span class="info-value">${escapeHtml(studentData.identificationMark || 'N/A')}</span></div>
           <div class="info-item"><span class="info-label">17. Physical Fitness:</span><span class="info-value">${escapeHtml(studentData.physicalFitness || 'N/A')}</span></div>
           ${studentData.illness ? `<div class="info-item"><span class="info-label">Illness:</span><span class="info-value">${escapeHtml(studentData.illness)}</span></div>` : ''}
