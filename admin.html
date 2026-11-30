@@ -937,10 +937,6 @@ async function previewAllHalltickets() {
 
       html += generateHallticketHtml({ collegeInfo: {}, studentData });
       count++;
-
-      if (i < result.data.length - 1) {
-        html += '<div class="document-separator" style="page-break-after: always;"></div>';
-      }
     }
 
     document.getElementById('adminPanelSection').style.display = 'none';
