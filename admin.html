@@ -322,7 +322,7 @@
 /* ============================================================
  * GLOBAL CONFIG
  * ============================================================ */
-const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzsElVYHp2wH1_6_WbHThkcpGhLlYQfO16VGD2AtBX_zt0uEx95Yw6qWD4fl0hg308oOw/exec';
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycby0lIAsj5Hg3PEJv-G4A6ciod1u-6--iNrKescWNnPxD2lSwN8tFGPF3fEB9HqMnoY7mw/exec';
 
 /* ============================================================
  * PHOTO URL FIX — FULLY REWRITTEN
@@ -1050,15 +1050,22 @@ async function showApplicationData() {
                   <div class="col-12"><label class="form-label">Reason for Guardian (if applicable)</label><textarea class="form-control" id="editGuardianReason" rows="2"></textarea></div>
                   <div class="col-md-6"><label class="form-label">Madrasa Class</label><input class="form-control" id="editMadrasaclass"></div>
                   <div class="col-md-6"><label class="form-label">School Class</label><input class="form-control" id="editSchoolclass"></div>
-                  <div class="col-md-6"><label class="form-label">Previous Study</label><input class="form-control" id="editPreviousStudy"></div>
-                  <div class="col-md-6"><label class="form-label">Previous Institution</label><input class="form-control" id="editPreviousInstitution"></div>
+                  <div class="col-md-6"><label class="form-label">Old Institution (Yes / No)</label><input class="form-control" id="editPreviousStudy"></div>
+                  <div class="col-md-6"><label class="form-label">Name of Institution</label><input class="form-control" id="editPreviousInstitution"></div>
                   <div class="col-md-6"><label class="form-label">Study Duration</label><input class="form-control" id="editStudyDuration"></div>
                   <div class="col-md-6"><label class="form-label">Juz Count</label><input class="form-control" id="editJuzCount"></div>
                   <div class="col-12"><label class="form-label">Reason for Leaving</label><textarea class="form-control" id="editReasonForLeaving" rows="2"></textarea></div>
                   <div class="col-md-6"><label class="form-label">Head Teacher Phone</label><input type="tel" class="form-control" id="editHeadTeacherPhone"></div>
                   <div class="col-md-6"><label class="form-label">Identification Mark</label><input class="form-control" id="editIdentificationMark"></div>
                   <div class="col-md-6"><label class="form-label">Physical Fitness</label><input class="form-control" id="editPhysicalFitness"></div>
-                  <div class="col-md-6"><label class="form-label">Illness</label><input class="form-control" id="editIllness"></div>
+                  <div class="col-md-6"><label class="form-label">Illness Name</label><input class="form-control" id="editIllness"></div>
+                  <div class="col-md-4"><label class="form-label">Additional 1</label><input class="form-control" id="editAdditional1"></div>
+                  <div class="col-md-4"><label class="form-label">Additional 2</label><input class="form-control" id="editAdditional2"></div>
+                  <div class="col-md-4"><label class="form-label">Additional 3</label><input class="form-control" id="editAdditional3"></div>
+                  <div class="col-md-4"><label class="form-label">Age</label><input class="form-control" id="editAge"></div>
+                  <div class="col-md-4"><label class="form-label">Register Number</label><input class="form-control" id="editRegisterNo"></div>
+                  <div class="col-md-4"><label class="form-label">Payment Status</label><select class="form-select" id="editPaymentStatus"><option value="NO">NO</option><option value="YES">YES</option></select></div>
+                  <div class="col-12"><small class="text-muted">Submission Date, Application ID എന്നിവ തിരിച്ചറിയൽ വിവരങ്ങളായതിനാൽ മാറ്റമില്ലാതെ സംരക്ഷിക്കും.</small></div>
                   <div class="col-12">
                     <label class="form-label">Student Photo (choose only if you want to replace the current photo)</label>
                     <div class="d-flex align-items-center gap-3 flex-wrap">
@@ -1126,7 +1133,13 @@ function openApplicationEdit(index) {
   set('editHeadTeacherPhone', pick('Head Teacher Phone', 'headTeacherPhone'));
   set('editIdentificationMark', pick('Identification Mark', 'identificationMark'));
   set('editPhysicalFitness', pick('Physical Fitness', 'physicalFitness'));
-  set('editIllness', pick('Illness', 'illness'));
+  set('editIllness', pick('Illness Name', 'Illness', 'illness'));
+  set('editAdditional1', pick('ADDITIONAL 1', 'Additional 1', 'AB'));
+  set('editAdditional2', pick('ADDITIONAL 2', 'Additional 2', 'AC'));
+  set('editAdditional3', pick('ADDITIONAL 3', 'Additional 3', 'AD'));
+  set('editAge', pick('AGE', 'Age', 'AF'));
+  set('editRegisterNo', pick('Reg. No', 'Register No', 'Register Number', 'AG'));
+  set('editPaymentStatus', String(pick('Payment Status', 'AH') || 'NO').toUpperCase().trim());
 
   const photo = fixPhotoUrl(String(pick('Photo URL', 'Photo', 'Photo Url', 'photoUrl', 'Image') || ''));
   const photoEl = document.getElementById('editCurrentPhoto');
@@ -1171,7 +1184,13 @@ async function submitApplicationEdit(event) {
     headTeacherPhone: document.getElementById('editHeadTeacherPhone').value.trim(),
     identificationMark: document.getElementById('editIdentificationMark').value.trim(),
     physicalFitness: document.getElementById('editPhysicalFitness').value.trim(),
-    illness: document.getElementById('editIllness').value.trim()
+    illness: document.getElementById('editIllness').value.trim(),
+    additional1: document.getElementById('editAdditional1').value.trim(),
+    additional2: document.getElementById('editAdditional2').value.trim(),
+    additional3: document.getElementById('editAdditional3').value.trim(),
+    age: document.getElementById('editAge').value.trim(),
+    registerNo: document.getElementById('editRegisterNo').value.trim(),
+    paymentStatus: document.getElementById('editPaymentStatus').value
   };
 
   if (!payload.studentName || !payload.dob || !payload.phoneNumber) {
