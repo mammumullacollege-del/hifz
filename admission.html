@@ -1186,7 +1186,6 @@ function generateResultHtml(data) {
     </div>
   `;
 }
-
 function displayDocument(htmlContent) {
   document.getElementById('mainContentArea').style.display = 'none';
   document.getElementById('documentDisplayArea').style.display = 'block';
@@ -1196,14 +1195,55 @@ function displayDocument(htmlContent) {
 function downloadAsPdf(elementId, fileName) {
   const element = document.getElementById(elementId);
   if (!element) return;
+  const source = element.querySelector('.document-container') || element;
+  const clone = source.cloneNode(true);
+  clone.style.width = '210mm';
+  clone.style.minHeight = '297mm';
+  clone.style.height = 'auto';
+  clone.style.margin = '0';
+  clone.style.boxShadow = 'none';
+  clone.style.borderRadius = '0';
+  clone.style.background = 'white';
+  clone.style.position = 'relative';
+  clone.style.overflow = 'hidden';
+  const watermark = clone.querySelector('.document-watermark');
+  if (watermark) watermark.style.display = 'none';
+  const header = clone.querySelector('.document-header');
+  if (header) {
+    header.style.background = 'white';
+    header.style.color = 'black';
+    header.style.borderBottom = '3px solid #c19a3f';
+    header.querySelectorAll('.document-college-name, .document-arabic, .document-address, .document-title')
+      .forEach(el => { el.style.color = 'black'; });
+    const logo = header.querySelector('.document-logo');
+    if (logo) logo.style.border = '2px solid #c19a3f';
+  }
+  const temp = document.createElement('div');
+  temp.style.cssText = 'position:fixed;left:-9999px;top:0;width:210mm;background:white;z-index:-1;';
+  temp.appendChild(clone);
+  document.body.appendChild(temp);
   const opt = {
-    margin: 0,
+    margin: [4, 4, 4, 4],
     filename: fileName || 'application.pdf',
     image: { type: 'jpeg', quality: 0.98 },
-    html2canvas: { scale: 2, useCORS: true },
-    jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
+    html2canvas: {
+      scale: 2,
+      useCORS: true,
+      allowTaint: true,
+      logging: false,
+      letterRendering: true,
+      backgroundColor: '#ffffff'
+    },
+    jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
+    pagebreak: { mode: ['avoid-all', 'css', 'legacy'] }
   };
-  html2pdf().set(opt).from(element).save();
+  html2pdf().set(opt).from(clone).save().then(function () {
+    document.body.removeChild(temp);
+  }).catch(function (err) {
+    console.error('PDF generation failed:', err);
+    document.body.removeChild(temp);
+    alert('PDF ഉണ്ടാക്കാൻ കഴിഞ്ഞില്ല. Print ബട്ടൺ ഉപയോഗിക്കുക.');
+  });
 }
 async function handleApplicationSubmit(e) {
   e.preventDefault();
