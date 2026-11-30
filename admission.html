@@ -189,45 +189,23 @@
 @media print {
   body * { visibility: hidden; }
   .document-container, .document-container * { visibility: visible; }
-  .document-container {
-    position: absolute; top: 0; left: 0; width: 210mm !important; 
-    height: auto !important; min-height: 297mm !important; 
-    margin: 0 !important; box-shadow: none !important; border-radius: 0 !important;
-  }
-  
-   .document-header {
-    background: white !important;
-    color: black !important;     
-    border-bottom: 3px solid #c19a3f !important; 
-  }
-
+  .document-container {position: absolute; top: 0; left: 0; width: 210mm !important; height: auto !important; min-height: 297mm !important; margin: 0 !important; box-shadow: none !important; border-radius: 0 !important;}
+  .document-header { background: white !important; color: black !important; border-bottom: 3px solid #c19a3f !important; }
   .document-header .document-college-name, 
   .document-header .document-arabic, 
   .document-header .document-address, 
-  .document-header .document-title {
-    color: black !important;
-  }
-
-  .document-header .document-logo {
-    border: 2px solid #c19a3f !important; 
-  }
-
-  .document-watermark, .no-print { 
-    display: none !important; 
-  }
-  
+  .document-header .document-title {color: black !important;}
+  .document-header .document-logo {border: 2px solid #c19a3f !important; }
+  .document-watermark, .no-print { display: none !important; }
   @page { size: A4; margin: 4mm; }
-  body { margin: 0; padding: 0; background: white; }
-}
+  body { margin: 0; padding: 0; background: white; }}
     @media (min-width: 992px) {
         .dropdown-submenu { position: relative; }
         .dropdown-submenu:hover > .collapse { display: block !important; }
         .dropdown-submenu .collapse {position:absolute; top:0; left:100%; z-index:1000; min-width:12rem; padding:0.5rem 0; margin:0; font-size:1rem; background-color:var(--islamic-green); border:1px solid var(--islamic-gold); border-radius:0 0.5rem 0.5rem 0.5rem;}
-        .dropdown-submenu > a:after { content: "›"; float: right; margin-right: -0.5rem; font-size: 1.2rem; }
-    }
+        .dropdown-submenu > a:after { content: "›"; float: right; margin-right: -0.5rem; font-size: 1.2rem; } }
     @media (max-width: 991px) {
-        .dropdown-submenu .collapse {position:static; width:auto; border:none; box-shadow:none; background:rgba(0,0,0,0.1); margin-left:1.2rem;}
-    }
+        .dropdown-submenu .collapse {position:static; width:auto; border:none; box-shadow:none; background:rgba(0,0,0,0.1); margin-left:1.2rem;}}
     @media (max-width: 768px) {
         body{padding-top:110px !important;}
         .navbar-optimized{height:70px;padding:0.3rem 0;}
