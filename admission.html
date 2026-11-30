@@ -198,14 +198,14 @@
    .document-header {
     background: white !important;
     color: black !important;     
-    border-bottom: 3px solid black !important; 
+    border-bottom: 3px solid #c19a3f !important; 
   }
 
   .document-header .document-college-name, 
   .document-header .document-arabic, 
   .document-header .document-address, 
   .document-header .document-title {
-    color: black !important; /* ഹെഡറിലെ എല്ലാ ടെക്സ്റ്റുകളും കറുപ്പാക്കുന്നു */
+    color: black !important;
   }
 
   .document-header .document-logo {
@@ -777,9 +777,7 @@
 <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 
 <script>
-/* ============================================================
- * INIT
- * ============================================================ */
+
 document.addEventListener('DOMContentLoaded', function() {
   document.getElementById('tickerExamDate').innerHTML = CONFIG.EXAM_DATE_DDMMYYYY + ' ' + CONFIG.EXAM_DAY_MALAYALAM + ' ഹിഫ്‌ള് സെലക്ഷന്‍ പരീക്ഷ, ' + CONFIG.APPLICATION_DEADLINE_DDMMYYYY + ' ന് മുമ്പ് അപേക്ഷ സമർപ്പിക്കുക';
   document.getElementById('tickerResultDate').innerHTML = CONFIG.RESULT_PUBLISH_DATE_DDMMYYYY + ' ' + CONFIG.RESULT_PUBLISH_DAY_MALAYALAM + ' ' + CONFIG.RESULT_PUBLISH_TIME + ' ഹിഫ്‌ള് സെലക്ഷന്‍ പരീക്ഷ റിസള്‍ട്ട് പബ്ലിഷ് ചെയ്യും';
@@ -795,9 +793,6 @@ function initializePage() {
   dropdownElementList.map(function (el) { return new bootstrap.Collapse(el, { toggle: false }); });
 }
 
-/* ============================================================
- * NAVIGATION
- * ============================================================ */
 function showDashboard() {
   document.getElementById('mainContentArea').style.display = 'block';
   document.getElementById('documentDisplayArea').style.display = 'none';
@@ -828,9 +823,6 @@ function showForm(formId) {
   }
 }
 
-/* ============================================================
- * FORM HELPERS
- * ============================================================ */
 function validateAndCalculateAge(dobString) {
   if (!dobString) return false;
   const birthDate = new Date(dobString);
@@ -870,9 +862,6 @@ function toggleSubmitButton(enabled) {
   document.getElementById('submitApplicationBtn').disabled = !enabled;
 }
 
-/* ============================================================
- * PHOTO UPLOAD
- * ============================================================ */
 function handleDragOver(e) { e.preventDefault(); e.stopPropagation(); document.getElementById('fileUploadContainer').classList.add('dragover'); }
 function handleDragLeave(e) { e.preventDefault(); e.stopPropagation(); document.getElementById('fileUploadContainer').classList.remove('dragover'); }
 function handleDrop(e) {
@@ -901,9 +890,6 @@ function removePhoto() {
   document.getElementById('removePhotoBtn').style.display = 'none';
 }
 
-/* ============================================================
- * IMAGE COMPRESSION (IMPORTANT!)
- * ============================================================ */
 function compressImage(file, maxSizeKB) {
   maxSizeKB = maxSizeKB || 800;
   return new Promise(function(resolve, reject) {
@@ -936,18 +922,12 @@ function compressImage(file, maxSizeKB) {
   });
 }
 
-/* ============================================================
- * UTILITIES
- * ============================================================ */
 function escapeHtml(text) {
   if (!text) return '';
   const map = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' };
   return String(text).replace(/[&<>"']/g, function(m) { return map[m]; });
 }
 
-/* ============================================================
- * DOCUMENT GENERATORS
- * ============================================================ */
 function generateApplicationHtml(data) {
   const studentData = data.studentData;
   const hasValidPhoto = studentData.photoUrl && (
@@ -1235,9 +1215,6 @@ function displayDocument(htmlContent) {
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-/* ============================================================
- * API HANDLERS
- * ============================================================ */
 async function handleApplicationSubmit(e) {
   e.preventDefault();
   showLoading('Searching Application', 'Please wait while we fetch your details');
@@ -1393,9 +1370,6 @@ async function handleNewApplicationSubmit(e) {
   }
 }
 
-/* ============================================================
- * LOADING
- * ============================================================ */
 function showLoading(message, subMessage) {
   document.getElementById('loadingText').textContent = message || 'Processing...';
   document.getElementById('loadingSubtext').textContent = subMessage || 'Please wait a moment';
@@ -1406,9 +1380,6 @@ function hideLoading() {
   document.getElementById('loadingOverlay').style.display = 'none';
 }
 
-/* ============================================================
- * TICKER
- * ============================================================ */
 function adjustTickerSpeed() {
   const tickerWrapper = document.querySelector('.ticker-wrapper');
   if (!tickerWrapper) return;
@@ -1424,7 +1395,6 @@ window.addEventListener('resize', adjustTickerSpeed);
 </script>
 
 <script>
-/* Load navbar & footer (optional external files) */
 fetch('navbar.html')
   .then(r => r.text())
   .then(data => { document.getElementById('navbar-container').innerHTML = data; })
