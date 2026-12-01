@@ -11,11 +11,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@400;600;700&display=swap" rel="stylesheet">
   <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
-
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
-
   <style>
     :root {--islamic-green:#0a5c36; --islamic-gold:#c19a3f; --islamic-cream:#f8f3e6; --islamic-light:#e9f5e9; --dark-green:#064e3b; --transition:all 0.3s ease;}
     body {font-family:'Poppins',sans-serif; background-color:var(--islamic-cream); color:#333; scroll-behavior:smooth; overflow-x:hidden; padding-top:80px;}
@@ -99,13 +97,10 @@
     .note-title {font-size:12px; font-weight:600; color:#856404; margin-bottom:6px;}
     .note-content {font-size:11px; color:#856404; line-height:1.4;}
     * {
-  -webkit-print-color-adjust: exact !important;
-  print-color-adjust: exact !important;
-}
+  -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
 @media print {
   body * { visibility: hidden; }
-  .document-container,
-  .document-container * { visibility: visible; }
+  .document-container, .document-container * { visibility: visible; }
   .document-container { position: relative !important; top: auto !important; left: auto !important; width: 210mm !important; height: auto !important; min-height: 0 !important; margin: 0 auto !important; box-shadow: none !important; border-radius: 0 !important; page-break-after: always; break-after: page; page-break-inside: avoid; break-inside: avoid; overflow: visible !important;}
   .document-container:last-child,
   .document-container:last-of-type { page-break-after: auto; break-after: auto; }
@@ -126,8 +121,7 @@
   .whatsapp-float,
   .islamic-ornament { display: none !important; }
   @page { size: A4; margin: 4mm; }
-  body { margin: 0; padding: 0; background: white; }
-}
+  body { margin: 0; padding: 0; background: white; }}
     .footer {background:linear-gradient(135deg,var(--dark-green),var(--islamic-green)); border-top:3px solid var(--islamic-gold); padding:3rem 0 1.5rem; color:white;}
     .footer-brand {font-size:1.8rem; font-weight:700; color:var(--islamic-gold); margin-bottom:1rem;}
     .social-links {display:flex; gap:12px; margin-top:1rem;}
@@ -143,22 +137,12 @@
     .ornament-1 {top:20%; left:5%; animation:float 6s ease-in-out infinite;}
     .ornament-2 {top:60%; right:5%; animation:float 8s ease-in-out infinite reverse;}
     .ornament-3 {bottom:20%; left:10%; animation:float 7s ease-in-out infinite;}
-    
-    .admin-nav {
-      background: white; border-bottom: 2px solid var(--islamic-gold); position: relative; z-index: 1000; margin-bottom: 2rem;
-    }
-    .admin-nav-container {
-      display: flex; justify-content: center; flex-wrap: wrap; gap: 5px; padding: 0.5rem 0;
-    }
-    .admin-nav-tab {
-      padding: 0.75rem 1.5rem; border: none; background: transparent; color: #666; font-weight: 500; border-radius: 8px; transition: var(--transition); display: flex; align-items: center; gap: 8px;
-    }
+    .admin-nav { background: white; border-bottom: 2px solid var(--islamic-gold); position: relative; z-index: 1000; margin-bottom: 2rem; }
+    .admin-nav-container { display: flex; justify-content: center; flex-wrap: wrap; gap: 5px; padding: 0.5rem 0; }
+    .admin-nav-tab { padding: 0.75rem 1.5rem; border: none; background: transparent; color: #666; font-weight: 500; border-radius: 8px; transition: var(--transition); display: flex; align-items: center; gap: 8px;}
     .admin-nav-tab:hover {background: rgba(10, 92, 54, 0.1); color: var(--islamic-green);}
-    .admin-card {
-      background: white; border-radius: 15px; overflow: hidden; transition: var(--transition); border: 2px solid transparent; box-shadow: 0 5px 15px rgba(0,0,0,0.08); height: 100%; position: relative;
-    }
+    .admin-card { background: white; border-radius: 15px; overflow: hidden; transition: var(--transition); border: 2px solid transparent; box-shadow: 0 5px 15px rgba(0,0,0,0.08); height: 100%; position: relative; }
     .admin-card:hover {transform: translateY(-8px); border-color: var(--islamic-gold); box-shadow: 0 15px 30px rgba(0,0,0,0.15);}
-    
     @media (max-width:768px) {body{padding-top:70px !important;} .navbar-optimized{height:70px;padding:0.3rem 0;} .page-header{height:26vh;min-height:180px;} .page-title{font-size:2.2rem;} .page-subtitle{font-size:1.1rem;} .content-section{padding:2.5rem 0;} .section-title{font-size:1.8rem;} .navbar-collapse{background:var(--dark-green);padding:1rem;border-radius:0 0 10px 10px;border:1px solid var(--islamic-gold);margin-top:0px;max-height:70vh;overflow-y:auto;} .form-container{padding:1.5rem;} .document-container{width:100%;box-shadow:none;border-radius:0;}}
     @media (max-width:576px) {.page-title{font-size:1.8rem;} .section-title{font-size:1.5rem;}}
     @media (min-width: 992px) {
@@ -169,26 +153,18 @@
     }
     @media (max-width: 991px) {
       .dropdown-submenu .collapse {    position: static;    width: auto;    border: none;    box-shadow: none;    background: rgba(0,0,0,0.1);
-    margin-left: 1.2rem;  }
-    }
-
+    margin-left: 1.2rem;  } }
     #adminDataTable { font-size: 0.85rem; max-height: 500px; overflow-y: auto; }
     #adminDataTable th, #adminDataTable td { white-space: nowrap; }
-
-
-    
-    .print-buttons-container {
-      text-align: center;
-      margin: 20px;
-      padding: 20px;
-      background: white;
-      border-radius: 10px;
-      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-    }
-    
-    .document-print-btn {
-      display: none;
-    }
+    .print-buttons-container { text-align: center; margin: 20px; padding: 20px; background: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+    .document-print-btn { display: none;}
+    #applicationEditModal .modal-dialog-scrollable { height: calc(100vh - 60px); max-height: calc(100vh - 60px); }
+    #applicationEditModal .modal-dialog-scrollable .modal-content { max-height: 100%; overflow: hidden; }
+    #applicationEditModal .modal-dialog-scrollable .modal-body { overflow-y: auto; max-height: calc(100vh - 200px); scrollbar-width: thin; scrollbar-color: #0a5c36 #f1f1f1; }
+    #applicationEditModal .modal-dialog-scrollable .modal-body::-webkit-scrollbar { width: 8px; }
+    #applicationEditModal .modal-dialog-scrollable .modal-body::-webkit-scrollbar-track { background: #f1f1f1; border-radius: 4px; }
+    #applicationEditModal .modal-dialog-scrollable .modal-body::-webkit-scrollbar-thumb {  background: #0a5c36; border-radius: 4px; }
+    #applicationEditModal .modal-dialog-scrollable .modal-body::-webkit-scrollbar-thumb:hover { background: #c19a3f; }
   </style>
 </head>
 <body>
@@ -203,7 +179,6 @@
     </div>
   </div>
 </div>
-
 <div class="modal fade" id="adminLoginModal" tabindex="-1" aria-labelledby="adminLoginModalLabel" aria-hidden="true">
   <div class="modal-dialog modal-dialog-centered">
     <div class="modal-content border-3" style="border-color: var(--islamic-gold);">
@@ -227,7 +202,6 @@
     </div>
   </div>
 </div>
-
 <section class="content-section" id="adminPanelSection" style="display:none; background: white;">
   <div class="container">
     <div class="admin-nav" data-aos="fade-down">
@@ -240,10 +214,8 @@
         </div>
       </div>
     </div>
-
     <div class="form-container mt-4" data-aos="fade-up">
       <h2 class="form-title text-center mb-4">Entrance Exam Portal</h2>
-
       <div class="row g-4 justify-content-center mb-5">
         <div class="col-md-6 col-lg-5">
           <div class="admin-card" style="border: 2px solid var(--islamic-green);">
@@ -270,7 +242,6 @@
           </div>
         </div>
       </div>
-
       <div class="row g-4">
         <div class="col-md-4">
           <div class="admin-card">
@@ -307,138 +278,68 @@
         </div>
       </div>
     </div>
-
     <div id="adminDataDisplay" class="mt-5"></div>
   </div>
 </section>
-
 <div id="documentDisplayArea" style="display: none;"></div>
 <div id="footer-container"></div>
-
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-
 <script>
-/* ============================================================
- * GLOBAL CONFIG
- * ============================================================ */
 const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycby0lIAsj5Hg3PEJv-G4A6ciod1u-6--iNrKescWNnPxD2lSwN8tFGPF3fEB9HqMnoY7mw/exec';
-
-/* ============================================================
- * PHOTO URL FIX — FULLY REWRITTEN
- * ============================================================
- * Handles ALL formats:
- *  - lh3.googleusercontent.com/d/FILE_ID=w1000  (new backend)  ✅ KEEP AS-IS
- *  - drive.google.com/thumbnail?id=FILE_ID
- *  - drive.google.com/file/d/FILE_ID/view
- *  - drive.google.com/uc?export=view&id=FILE_ID
- *  - drive.google.com/open?id=FILE_ID
- *  - bare FILE_ID
- *  - data:image base64
- *  - any http(s) URL
- * ============================================================ */
 function fixPhotoUrl(rawUrl) {
   if (!rawUrl || typeof rawUrl !== 'string') return '';
   const url = rawUrl.trim();
   if (url === '') return '';
-
-  // 1. lh3.googleusercontent.com — keep as-is (works perfectly in <img>)
   if (url.includes('lh3.googleusercontent.com')) {
     const m = url.match(/\/d\/([-\w]{25,})/);
     if (m) return `https://lh3.googleusercontent.com/d/${m[1]}=w1000`;
-    return url;
-  }
-
-  // 2. Already uc?export=view — keep as-is
+    return url; }
   if (url.includes('drive.google.com/uc?export=view')) return url;
-
-  // 3. thumbnail?id=FILE_ID
   if (url.includes('thumbnail?id=')) {
     const m = url.match(/id=([-\w]{25,})/);
-    return m ? `https://lh3.googleusercontent.com/d/${m[1]}=w1000` : '';
-  }
-
-  // 4. /file/d/FILE_ID/
+    return m ? `https://lh3.googleusercontent.com/d/${m[1]}=w1000` : ''; }
   if (url.includes('/file/d/')) {
     const m = url.match(/\/d\/([-\w]{25,})/);
-    return m ? `https://lh3.googleusercontent.com/d/${m[1]}=w1000` : '';
-  }
-
-  // 5. open?id=FILE_ID
+    return m ? `https://lh3.googleusercontent.com/d/${m[1]}=w1000` : ''; }
   if (url.includes('open?id=')) {
     const m = url.match(/id=([-\w]{25,})/);
-    return m ? `https://lh3.googleusercontent.com/d/${m[1]}=w1000` : '';
-  }
-
-  // 6. Bare FILE_ID
+    return m ? `https://lh3.googleusercontent.com/d/${m[1]}=w1000` : ''; }
   const bare = url.match(/^([-\w]{25,})$/);
   if (bare) return `https://lh3.googleusercontent.com/d/${bare[1]}=w1000`;
-
-  // 7. data:image or http(s) URL — keep as-is
   if (url.startsWith('data:image') || url.startsWith('http://') || url.startsWith('https://')) {
-    return url;
-  }
-
-  return '';
-}
-
-/* ============================================================
- * CASE-INSENSITIVE ROW GETTER
- * ============================================================
- * Backend may return headers like:
- *   "Photo URL", "photoUrl", "Photo", "PHOTO", "student_photo"
- * This helper matches ANY of them.
- * ============================================================ */
+    return url; }
+  return '';}
 function makeGetter(row) {
   if (!row || typeof row !== 'object') return () => '';
-  // Pre-compute normalized keys once
   const normalized = {};
   for (const key in row) {
     if (Object.prototype.hasOwnProperty.call(row, key)) {
       const norm = key.toLowerCase().replace(/[\s_\-\.]+/g, '');
-      normalized[norm] = row[key];
-    }
-  }
+      normalized[norm] = row[key]; } }
   return function get(header) {
     if (!header) return '';
     const norm = String(header).toLowerCase().replace(/[\s_\-\.]+/g, '');
     const v = normalized[norm];
-    return (v === null || v === undefined) ? '' : v;
-  };
-}
-
-/* ============================================================
- * EXTRACT PHOTO URL FROM A ROW (tries many header names)
- * ============================================================ */
+    return (v === null || v === undefined) ? '' : v; }; }
 function extractPhotoUrl(row, get) {
   const candidates = [
     'Photo URL', 'PhotoURL', 'Photo Url', 'photoUrl', 'photo_url',
     'Photo', 'PHOTO', 'photo', 'Student Photo', 'student_photo',
-    'Photo Link', 'PhotoLink', 'Image', 'IMAGE'
-  ];
+    'Photo Link', 'PhotoLink', 'Image', 'IMAGE' ];
   for (const name of candidates) {
     const val = get(name);
-    if (val && String(val).trim() !== '') return String(val).trim();
-  }
-  // Last resort — scan row keys containing "photo" or "image"
+    if (val && String(val).trim() !== '') return String(val).trim(); }
   for (const key in row) {
     if (/photo|image/i.test(key)) {
       const v = row[key];
-      if (v && String(v).trim() !== '') return String(v).trim();
-    }
-  }
-  return '';
-}
-
-/* ============================================================
- * DATA HELPERS
- * ============================================================ */
+      if (v && String(v).trim() !== '') return String(v).trim(); }  }
+  return '';}
 function formatDate(dateInput) {
   if (!dateInput) return '';
   try {
     if (typeof dateInput === 'string' && /^\d{2}-\d{2}-\d{4}$/.test(dateInput)) {
-      return dateInput;
-    }
+      return dateInput; }
     const date = new Date(dateInput);
     if (isNaN(date.getTime())) return String(dateInput);
     const d = date.getDate().toString().padStart(2, '0');
@@ -446,16 +347,12 @@ function formatDate(dateInput) {
     const y = date.getFullYear();
     return `${d}-${m}-${y}`;
   } catch (e) {
-    return String(dateInput || '');
-  }
-}
-
+    return String(dateInput || ''); }}
 function formatDateToDDMMYYYY(dateInput) {
   if (!dateInput || dateInput === 'N/A') return 'N/A';
   try {
     if (typeof dateInput === 'string' && /^\d{2}-\d{2}-\d{4}$/.test(dateInput)) {
-      return dateInput;
-    }
+      return dateInput; }
     let date;
     if (typeof dateInput === 'string' && dateInput.includes('-')) {
       const p = dateInput.split('-');
@@ -468,17 +365,13 @@ function formatDateToDDMMYYYY(dateInput) {
         ? new Date(parseInt(p[0]), parseInt(p[1]) - 1, parseInt(p[2]))
         : new Date(parseInt(p[2]), parseInt(p[1]) - 1, parseInt(p[0]));
     } else {
-      date = new Date(dateInput);
-    }
+      date = new Date(dateInput); }
     if (isNaN(date.getTime())) return String(dateInput).split(' ')[0];
     const d = date.getDate().toString().padStart(2, '0');
     const m = (date.getMonth() + 1).toString().padStart(2, '0');
     return `${d}-${m}-${date.getFullYear()}`;
   } catch (e) {
-    return String(dateInput).split(' ')[0];
-  }
-}
-
+    return String(dateInput).split(' ')[0]; }}
 function calculateAgeFromDOB(dobString) {
   if (!dobString || dobString === 'N/A' || dobString === '') return 'N/A';
   try {
@@ -494,8 +387,7 @@ function calculateAgeFromDOB(dobString) {
         ? new Date(parseInt(p[0]), parseInt(p[1]) - 1, parseInt(p[2]))
         : new Date(parseInt(p[2]), parseInt(p[1]) - 1, parseInt(p[0]));
     } else {
-      birthDate = new Date(dobString);
-    }
+      birthDate = new Date(dobString); }
     if (isNaN(birthDate.getTime())) return 'N/A';
     const today = new Date();
     let years = today.getFullYear() - birthDate.getFullYear();
@@ -510,19 +402,11 @@ function calculateAgeFromDOB(dobString) {
     if (years < 1) return `${months} months ${days} days`;
     return `${years} years ${months} months ${days} days`;
   } catch (e) {
-    return 'N/A';
-  }
-}
-
+    return 'N/A'; }}
 function escapeHtml(text) {
   if (text === null || text === undefined) return '';
   const map = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' };
-  return String(text).replace(/[&<>"']/g, m => map[m]);
-}
-
-/* ============================================================
- * PHOTO HTML BUILDER — with debug placeholder on error
- * ============================================================ */
+  return String(text).replace(/[&<>"']/g, m => map[m]);}
 function buildPhotoBox(photoUrl, caption) {
   caption = caption || 'Student Photo';
   const hasPhoto = photoUrl && (
@@ -531,7 +415,6 @@ function buildPhotoBox(photoUrl, caption) {
     photoUrl.includes('googleusercontent') ||
     photoUrl.includes('drive.google.com')
   );
-
   if (!hasPhoto) {
     return `
       <div style="position:absolute; top:20px; right:20px; text-align:center; z-index:1;">
@@ -543,9 +426,7 @@ function buildPhotoBox(photoUrl, caption) {
         </div>
         <div style="font-size:11px; color:#6c757d; margin-top:5px; font-weight:500;">${caption}</div>
       </div>
-    `;
-  }
-
+    `; }
   return `
     <div style="position:absolute; top:20px; right:20px; text-align:center; z-index:1;">
       <div style="width:140px; height:170px; border:2px solid #dee2e6; border-radius:10px; overflow:hidden; background:#f8f9fa; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 8px rgba(0,0,0,0.1);">
@@ -558,16 +439,10 @@ function buildPhotoBox(photoUrl, caption) {
       </div>
       <div style="font-size:11px; color:#6c757d; margin-top:5px; font-weight:500;">${caption}</div>
     </div>
-  `;
-}
-
-/* ============================================================
- * DOCUMENT GENERATORS
- * ============================================================ */
+  `;}
 function generateApplicationHtml(data) {
   const studentData = data.studentData || {};
   const photoBox = buildPhotoBox(studentData.photoUrl, 'Student Photo');
-
   return `
   <div class="document-container">
     <div class="document-watermark">APPLICATION FORM</div>
@@ -582,10 +457,8 @@ function generateApplicationHtml(data) {
         <div class="document-title">Application Form</div>
       </div>
     </div>
-
     <div class="document-content">
       ${photoBox}
-
       <div class="document-section-title">1. Personal Information</div>
       <div class="info-grid1" style="margin-right: 170px;">
         <div class="info-item"><span class="info-label">Application Date:</span><span class="info-value">${escapeHtml(studentData.submissionDate || formatDate(new Date()))}</span></div>
@@ -598,7 +471,6 @@ function generateApplicationHtml(data) {
         <div class="info-item"><span class="info-label">6. Phone Number:</span><span class="info-value">${escapeHtml(studentData.phoneNumber || 'N/A')}</span></div>
         <div class="info-item"><span class="info-label">7. WhatsApp Number:</span><span class="info-value">${escapeHtml(studentData.whatsappNumber || 'N/A')}</span></div>
       </div>
-
       <div class="document-section-title">2. Parent/Guardian Information</div>
       <div class="info-grid" style="margin-right: 170px;">
         <div class="info-item"><span class="info-label">8. Father's Name:</span><span class="info-value">${escapeHtml(studentData.fatherName || 'N/A')}</span></div>
@@ -607,7 +479,6 @@ function generateApplicationHtml(data) {
         <div class="info-item"><span class="info-label">11. Relationship:</span><span class="info-value">${escapeHtml(studentData.relationshipWithGuardian || 'N/A')}</span></div>
         <div class="info-item"><span class="info-label">12. Reason if Guardian not Father:</span><span class="info-value">${escapeHtml(studentData.guardianReason) || 'Not applicable'}</span></div>
       </div>
-
       <div class="document-section-title">3. Educational Information</div>
       <div class="info-grid" style="margin-right: 170px;">
         <div class="info-item"><span class="info-label">13. Madrasa:</span><span class="info-value">${escapeHtml(studentData.madrasa || 'N/A')}</span></div>
@@ -616,7 +487,6 @@ function generateApplicationHtml(data) {
         <div class="info-item"><span class="info-label">School Class:</span><span class="info-value">${escapeHtml(studentData.schoolclass || 'N/A')}</span></div>
         <div class="info-item"><span class="info-label">15. Previous Study:</span><span class="info-value">${escapeHtml(studentData.previousStudy || 'No')}</span></div>
       </div>
-
       ${studentData.previousStudy === 'Yes' ? `
         <div class="info-grid" style="margin-right: 170px;">
           <div class="info-item"><span class="info-label">Previous Institution:</span><span class="info-value">${escapeHtml(studentData.previousInstitution || 'N/A')}</span></div>
@@ -626,14 +496,12 @@ function generateApplicationHtml(data) {
           <div class="info-item"><span class="info-label">Head Teacher Phone:</span><span class="info-value">${escapeHtml(studentData.headTeacherPhone || 'N/A')}</span></div>
         </div>
       ` : ''}
-
       <div class="document-section-title">4. Medical & Identification</div>
       <div class="info-grid" style="margin-right: 170px;">
         <div class="info-item"><span class="info-label">16. Identification Mark:</span><span class="info-value">${escapeHtml(studentData.identificationMark || 'N/A')}</span></div>
         <div class="info-item"><span class="info-label">17. Physical Fitness:</span><span class="info-value">${escapeHtml(studentData.physicalFitness || 'N/A')}</span></div>
         ${studentData.illness ? `<div class="info-item"><span class="info-label">Illness:</span><span class="info-value">${escapeHtml(studentData.illness)}</span></div>` : ''}
       </div>
-
       <div class="document-declaration">
         <h3 class="document-section-title">Declaration</h3>
         <p style="text-align: justify; line-height: 1.4; margin-bottom: 18px; font-size: 11px;">
@@ -653,22 +521,18 @@ function generateApplicationHtml(data) {
         </div>
       </div>
     </div>
-
     <div class="document-footer">
       <p style="color:#495057; font-size:10px; margin:0;">
         <strong>College Contact:</strong> 9048020243 | <strong>Email:</strong> mammumullacollege@gmail.com
       </p>
     </div>
-  </div>`;
-}
-
+  </div>`;}
 function generateHallticketHtml(data) {
   const studentData = data.studentData || {};
   const photoBox = buildPhotoBox(studentData.photoUrl, 'Student Photo');
   const formattedDob = formatDateToDDMMYYYY(studentData.dob || 'N/A');
   const qrText = `Name: ${studentData.studentName || ''}, Register No: ${studentData.registerNo || ''}, DoB: ${formattedDob}, Exam Date: 15/02/2026, Venue: HIM Puthanpalli`;
   const qrCodeUrl = `https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=${encodeURIComponent(qrText)}`;
-
   return `
   <div class="document-container">
     <div class="document-watermark">HALL TICKET</div>
@@ -683,10 +547,8 @@ function generateHallticketHtml(data) {
         <div class="document-title">Entrance Exam Hall Ticket</div>
       </div>
     </div>
-
     <div class="document-content">
       ${photoBox}
-
       <div class="student-info-box" style="margin-right: 150px;">
         <div class="info-grid1">
           <div class="info-item"><span class="info-label">Register Number:</span><span class="info-value">${escapeHtml(studentData.registerNo || 'N/A')}</span></div>
@@ -699,7 +561,6 @@ function generateHallticketHtml(data) {
           <div class="info-item"><span class="info-label">Previous Study:</span><span class="info-value">${escapeHtml(studentData.previousStudy || 'N/A')}</span></div>
         </div>
       </div>
-
       <div class="exam-wrapper">
         <div class="exam-details-box">
           <div class="exam-title">Examination Details</div>
@@ -717,7 +578,6 @@ function generateHallticketHtml(data) {
             <div style="font-size:11px;color:#6c757d;margin-top:5px;font-weight:500;">QR Code</div>
           </div>
       </div>
-
       <table class="signing-table">
         <thead><tr><th>QIRA'ATH</th><th>HIFZ</th><th>SPOT</th><th>GK</th><th>MEMORY TEST</th></tr></thead>
         <tbody>
@@ -730,7 +590,6 @@ function generateHallticketHtml(data) {
           </tr>
         </tbody>
       </table>
-
       <div class="document-instructions">
         <div class="document-instructions-title">Important Instructions</div>
         <ul class="document-instructions-list">
@@ -743,23 +602,15 @@ function generateHallticketHtml(data) {
         </ul>
       </div>
     </div>
-
     <div class="document-footer">
       <p style="color:#495057; font-size:10px; margin:0;">
         <strong>College Contact:</strong> 9048020243 | <strong>Email:</strong> mammumullacollege@gmail.com
       </p>
     </div>
-  </div>`;
-}
-
-/* ============================================================
- * ADMIN AUTH
- * ============================================================ */
+  </div>`;}
 document.addEventListener('DOMContentLoaded', function () {
   const m = new bootstrap.Modal(document.getElementById('adminLoginModal'));
-  m.show();
-});
-
+  m.show();});
 document.getElementById('adminLoginForm')?.addEventListener('submit', function (e) {
   e.preventDefault();
   const u = document.getElementById('adminUsername').value.trim();
@@ -770,62 +621,42 @@ document.getElementById('adminLoginForm')?.addEventListener('submit', function (
     document.getElementById('adminDataDisplay').innerHTML = '';
     window.scrollTo({ top: 0, behavior: 'smooth' });
   } else {
-    alert('Wrong username or password');
-  }
-});
-
+    alert('Wrong username or password');}});
 function logoutAdmin() {
   document.getElementById('adminPanelSection').style.display = 'none';
   document.getElementById('adminDataDisplay').innerHTML = '';
   document.getElementById('documentDisplayArea').style.display = 'none';
   document.getElementById('documentDisplayArea').innerHTML = '';
-  new bootstrap.Modal(document.getElementById('adminLoginModal')).show();
-}
-
+  new bootstrap.Modal(document.getElementById('adminLoginModal')).show();}
 function showAdminDashboard() {
   document.getElementById('adminPanelSection').style.display = 'block';
   document.getElementById('documentDisplayArea').style.display = 'none';
   document.getElementById('documentDisplayArea').innerHTML = '';
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-}
-
-/* ============================================================
- * PREVIEW ALL APPLICATIONS (with photo fix)
- * ============================================================ */
+  window.scrollTo({ top: 0, behavior: 'smooth' });}
 async function previewAllApplications() {
   const displayArea = document.getElementById('adminDataDisplay');
   displayArea.innerHTML = '<div class="text-center my-5"><div class="spinner-border text-success"></div><p class="mt-3">Loading all applications...</p></div>';
-
   try {
     const resp = await fetch(`${SCRIPT_URL}?type=all_applications`);
     const result = await resp.json();
 
     if (result.status !== 'success' || !result.data?.length) {
       displayArea.innerHTML = '<div class="alert alert-warning">No applications found.</div>';
-      return;
-    }
-
+      return;    }
     console.log('📋 Available headers:', Object.keys(result.data[0]));
     console.log('🖼️ Sample row:', result.data[0]);
-
     let html = '';
     let count = 0;
-
     displayArea.innerHTML = `<div class="alert alert-info"><i class="fas fa-spinner fa-spin me-2"></i>Processing ${result.data.length} applications...</div>`;
-
     for (let i = 0; i < result.data.length; i++) {
       const row = result.data[i];
       const get = makeGetter(row);
-
       const rawPhoto = extractPhotoUrl(row, get);
       const photoUrl = fixPhotoUrl(rawPhoto);
-
       if (i < 3) {
         console.log(`Row ${i + 1} (${get('Name') || get('Student Name') || 'N/A'})`);
         console.log('   raw photo :', rawPhoto);
-        console.log('   fixed URL :', photoUrl);
-      }
-
+        console.log('   fixed URL :', photoUrl); }
       const studentData = {
         submissionDate: formatDate(get('Timestamp')) || formatDate(new Date()),
         applicationId: get('ID') || get('Reg. No') || get('Application ID') || `APP-${(i + 1).toString().padStart(4, '0')}`,
@@ -854,13 +685,9 @@ async function previewAllApplications() {
         identificationMark: get('Identification mark') || get('Identification Mark') || 'N/A',
         physicalFitness: get('Physical Fitness: yes or no') || get('Physical Fitness') || 'N/A',
         illness: get('ill name') || get('Illness') || '',
-        photoUrl: photoUrl
-      };
-
+        photoUrl: photoUrl };
       html += generateApplicationHtml({ collegeInfo: {}, studentData });
-      count++;
-    }
-
+      count++; }
     document.getElementById('adminPanelSection').style.display = 'none';
     const docArea = document.getElementById('documentDisplayArea');
     docArea.style.display = 'block';
@@ -874,54 +701,35 @@ async function previewAllApplications() {
         </button>
       </div>
       ${html}`;
-
     displayArea.innerHTML = '';
     window.scrollTo({ top: 0, behavior: 'smooth' });
-
   } catch (err) {
     console.error('❌ Preview error:', err);
     displayArea.innerHTML = `<div class="alert alert-danger">
       <i class="fas fa-exclamation-triangle me-2"></i> Error: ${err.message}
-    </div>`;
-  }
-}
-
-/* ============================================================
- * PREVIEW ALL HALL TICKETS (with photo fix)
- * ============================================================ */
+    </div>`;  }}
 async function previewAllHalltickets() {
   const displayArea = document.getElementById('adminDataDisplay');
   displayArea.innerHTML = '<div class="text-center my-5"><div class="spinner-border text-success"></div><p class="mt-3">Loading all hall tickets...</p></div>';
-
   try {
     const resp = await fetch(`${SCRIPT_URL}?type=all_halltickets`);
     const result = await resp.json();
-
     if (result.status !== 'success' || !result.data?.length) {
       displayArea.innerHTML = '<div class="alert alert-warning">No hall tickets found. Only applications with payment status YES are included.</div>';
-      return;
-    }
-
+      return; }
     console.log('🎫 Hall ticket headers:', Object.keys(result.data[0]));
-
     let html = '';
     let count = 0;
-
     displayArea.innerHTML = `<div class="alert alert-info"><i class="fas fa-spinner fa-spin me-2"></i>Processing ${result.data.length} hall tickets...</div>`;
-
     for (let i = 0; i < result.data.length; i++) {
       const row = result.data[i];
       const get = makeGetter(row);
-
       const rawPhoto = extractPhotoUrl(row, get);
       const photoUrl = fixPhotoUrl(rawPhoto);
-
       if (i < 3) {
         console.log(`Hall ticket ${i + 1} (${get('Name') || get('Student Name') || 'N/A'})`);
         console.log('   raw photo :', rawPhoto);
-        console.log('   fixed URL :', photoUrl);
-      }
-
+        console.log('   fixed URL :', photoUrl); }
       const dobRaw = get('DOB') || get('Date of Birth') || '';
       const studentData = {
         registerNo: get('Reg. No') || get('ID') || get('Application ID') || `AMCT-${(i + 1).toString().padStart(2, '0')}`,
@@ -932,26 +740,19 @@ async function previewAllHalltickets() {
         address: get('Address') || 'N/A',
         phoneNumber: get('MOB') || get('Mobile') || get('Phone Number') || 'N/A',
         previousStudy: get('Previous Study') || get('Old institution') || 'N/A',
-        photoUrl: photoUrl
-      };
-
+        photoUrl: photoUrl };
       html += generateHallticketHtml({ collegeInfo: {}, studentData });
-      count++;
-    }
-
+      count++;  }
     document.getElementById('adminPanelSection').style.display = 'none';
     const docArea = document.getElementById('documentDisplayArea');
     docArea.style.display = 'block';
-    
-    // 🎁 BONUS: Calculate paid/unpaid counts
     const paidCount = result.data.filter(r => {
   const get = makeGetter(r);
   const val = String(get('Payment Status') || get('Payment') || get('Paid') || '').trim().toUpperCase();
   return val === 'YES' || val === 'Y' || val === 'TRUE';
 }).length;
     const unpaidCount = result.data.length - paidCount;
-    
-    docArea.innerHTML = `
+     docArea.innerHTML = `
       <div class="print-buttons-container">
         <button onclick="window.print()" class="btn-gold btn-lg me-3">
           <i class="fas fa-print me-2"></i> PRINT ALL (${count} Hall Tickets)
@@ -966,34 +767,22 @@ async function previewAllHalltickets() {
         </div>
       </div>
       ${html}`;
-
     displayArea.innerHTML = '';
     window.scrollTo({ top: 0, behavior: 'smooth' });
-
   } catch (err) {
     console.error('❌ Preview error:', err);
     displayArea.innerHTML = `<div class="alert alert-danger">
       <i class="fas fa-exclamation-triangle me-2"></i> Error: ${err.message}
-    </div>`;
-  }
-}
-
-/* ============================================================
- * TABLES
- * ============================================================ */
+    </div>`;  }}
 async function showApplicationData() {
   const area = document.getElementById('adminDataDisplay');
   area.innerHTML = '<div class="text-center my-5"><div class="spinner-border text-success"></div><p class="mt-3">Loading data...</p></div>';
-
   try {
     const resp = await fetch(`${SCRIPT_URL}?type=all_applications`);
     const result = await resp.json();
     if (result.status !== 'success' || !result.data?.length) {
       area.innerHTML = '<div class="alert alert-warning">No data found.</div>';
-      return;
-    }
-
-    // Keep the original rows available for the Edit buttons.
+      return; }
     window._amctApplicationRows = result.data;
     let html = `<div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
         <h3 class="mb-0">Applications</h3>
@@ -1005,7 +794,6 @@ async function showApplicationData() {
     const headers = Object.keys(result.data[0]);
     headers.forEach(h => html += `<th>${escapeHtml(h)}</th>`);
     html += `</tr></thead><tbody>`;
-
     result.data.forEach((row, index) => {
       html += `<tr><td><button type="button" class="btn btn-sm btn-success" onclick="openApplicationEdit(${index})"><i class="fas fa-edit me-1"></i>Edit</button></td>`;
       headers.forEach(k => {
@@ -1014,14 +802,10 @@ async function showApplicationData() {
           if (fixed) {
             html += `<td><img src="${escapeHtml(fixed)}" style="max-height:50px;max-width:50px;border-radius:4px;object-fit:cover;" referrerpolicy="no-referrer" onerror="this.style.display='none'"></td>`;
           } else {
-            html += `<td>${escapeHtml(row[k])}</td>`;
-          }
+            html += `<td>${escapeHtml(row[k])}</td>`; }
         } else {
-          html += `<td>${escapeHtml(row[k])}</td>`;
-        }
-      });
-      html += '</tr>';
-    });
+          html += `<td>${escapeHtml(row[k])}</td>`;  } });
+      html += '</tr>'; });
     html += `</tbody></table></div>
       <div class="modal fade" id="applicationEditModal" tabindex="-1" aria-hidden="true">
         <div class="modal-dialog modal-xl modal-dialog-scrollable">
@@ -1088,22 +872,17 @@ async function showApplicationData() {
     area.innerHTML = html;
   } catch (err) {
     console.error('Application table error:', err);
-    area.innerHTML = '<div class="alert alert-danger">Failed to load data.</div>';
-  }
-}
-
+    area.innerHTML = '<div class="alert alert-danger">Failed to load data.</div>'; }}
 function openApplicationEdit(index) {
   const row = window._amctApplicationRows?.[index];
   if (!row) return alert('Student record not found. Please refresh the table.');
   const get = makeGetter(row);
   const pick = (...names) => {
     for (const name of names) { const value = get(name); if (value !== '') return value; }
-    return '';
-  };
+    return ''; };
   const set = (id, value) => { const el = document.getElementById(id); if (el) { const v = value == null ? '' : String(value); if ('value' in el) el.value = v; else el.textContent = v; } };
   const appId = pick('Application ID', 'ApplicationId', 'Application Id', 'ID', 'col_31', 'AE');
   if (!appId) return alert('Application ID is missing in this row. Update cancelled to avoid changing the wrong student.');
-
   set('editAppId', appId);
   set('editApplicationId', 'Application ID: ' + appId);
   set('editStudentName', pick('Student Name', 'Name', 'studentName'));
@@ -1140,16 +919,13 @@ function openApplicationEdit(index) {
   set('editAge', pick('AGE', 'Age', 'AF'));
   set('editRegisterNo', pick('Reg. No', 'Register No', 'Register Number', 'AG'));
   set('editPaymentStatus', String(pick('Payment Status', 'AH') || 'NO').toUpperCase().trim());
-
   const photo = fixPhotoUrl(String(pick('Photo URL', 'Photo', 'Photo Url', 'photoUrl', 'Image') || ''));
   const photoEl = document.getElementById('editCurrentPhoto');
   photoEl.src = photo;
   photoEl.style.display = photo ? 'block' : 'none';
   document.getElementById('editPhoto').value = '';
   document.getElementById('editApplicationMessage').innerHTML = '';
-  bootstrap.Modal.getOrCreateInstance(document.getElementById('applicationEditModal')).show();
-}
-
+  bootstrap.Modal.getOrCreateInstance(document.getElementById('applicationEditModal')).show();}
 async function submitApplicationEdit(event) {
   event.preventDefault();
   const btn = document.getElementById('saveApplicationEditBtn');
@@ -1157,7 +933,6 @@ async function submitApplicationEdit(event) {
   const photoInput = document.getElementById('editPhoto');
   const applicationId = document.getElementById('editAppId').value;
   if (!applicationId) return alert('Application ID missing.');
-
   const payload = {
     action: 'updateApplication', applicationId,
     studentName: document.getElementById('editStudentName').value.trim(),
@@ -1192,17 +967,13 @@ async function submitApplicationEdit(event) {
     registerNo: document.getElementById('editRegisterNo').value.trim(),
     paymentStatus: document.getElementById('editPaymentStatus').value
   };
-
   if (!payload.studentName || !payload.dob || !payload.phoneNumber) {
     message.innerHTML = '<div class="alert alert-warning mb-0">Student Name, Date of Birth, and Phone Number are required.</div>';
-    return;
-  }
-
+    return; }
   try {
     btn.disabled = true;
     btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Updating...';
     message.innerHTML = '<div class="text-info">Saving changes to Google Sheets...</div>';
-
     if (photoInput.files && photoInput.files[0]) {
       const file = photoInput.files[0];
       if (!file.type.startsWith('image/')) throw new Error('Please select a valid image file.');
@@ -1210,10 +981,7 @@ async function submitApplicationEdit(event) {
       payload.photo = JSON.stringify({
         data: dataUrl.split(',')[1],
         mimeType: 'image/jpeg',
-        name: file.name.replace(/\.[^.]+$/, '') + '.jpg'
-      });
-    }
-
+        name: file.name.replace(/\.[^.]+$/, '') + '.jpg' }); }
     const body = new URLSearchParams();
     Object.keys(payload).forEach(key => body.append(key, payload[key]));
     const response = await fetch(SCRIPT_URL, {
@@ -1223,7 +991,6 @@ async function submitApplicationEdit(event) {
     });
     const result = await response.json();
     if (!response.ok || result.status !== 'success') throw new Error(result.message || 'Update failed.');
-
     message.innerHTML = '<div class="alert alert-success mb-0"><i class="fas fa-check-circle me-2"></i>Application updated successfully.</div>';
     setTimeout(async () => {
       bootstrap.Modal.getOrCreateInstance(document.getElementById('applicationEditModal')).hide();
@@ -1234,21 +1001,16 @@ async function submitApplicationEdit(event) {
     message.innerHTML = `<div class="alert alert-danger mb-0">${escapeHtml(error.message || 'Could not update application.')}</div>`;
   } finally {
     btn.disabled = false;
-    btn.innerHTML = '<i class="fas fa-save me-1"></i> Update Application';
-  }
-}
-
+    btn.innerHTML = '<i class="fas fa-save me-1"></i> Update Application'; }}
 async function showResultsData() {
   const area = document.getElementById('adminDataDisplay');
   area.innerHTML = '<div class="text-center my-5"><div class="spinner-border text-success"></div><p class="mt-3">Loading results...</p></div>';
-
   try {
     const resp = await fetch(`${SCRIPT_URL}?type=all_results`);
     const result = await resp.json();
     if (result.status !== 'success' || !result.data?.length) {
       area.innerHTML = '<div class="alert alert-warning">No results found.</div>';
-      return;
-    }
+      return; }
     let html = `<h3 class="text-center mb-4">Results</h3>
       <div class="table-responsive" id="adminDataTable">
         <table class="table table-bordered table-striped table-hover">
@@ -1259,18 +1021,11 @@ async function showResultsData() {
     result.data.forEach(row => {
       html += '<tr>';
       headers.forEach(k => html += `<td>${escapeHtml(row[k])}</td>`);
-      html += '</tr>';
-    });
+      html += '</tr>'; });
     html += '</tbody></table></div>';
     area.innerHTML = html;
   } catch (err) {
-    area.innerHTML = '<div class="alert alert-danger">Failed to load results.</div>';
-  }
-}
-
-/* ============================================================
- * NAVBAR & FOOTER LOAD
- * ============================================================ */
+    area.innerHTML = '<div class="alert alert-danger">Failed to load results.</div>';}}
 fetch('navbar.html')
   .then(r => r.text())
   .then(data => {
@@ -1279,17 +1034,12 @@ fetch('navbar.html')
       t.addEventListener('click', function (e) {
         e.preventDefault();
         const target = document.querySelector(t.getAttribute('data-bs-target'));
-        new bootstrap.Collapse(target, { toggle: true });
-      });
-    });
-  })
+        new bootstrap.Collapse(target, { toggle: true }); }); }); })
   .catch(err => console.warn('Navbar not loaded:', err));
-
 fetch('footer.html')
   .then(r => r.text())
   .then(data => { document.getElementById('footer-container').innerHTML = data; })
   .catch(err => console.warn('Footer not loaded:', err));
-
 AOS.init();
 </script>
 </body>
