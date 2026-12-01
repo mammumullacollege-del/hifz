@@ -243,8 +243,9 @@
         .info-grid, .info-grid1 { grid-template-columns: 1fr;}
         .document-signature-section { display: flex !important; flex-direction: column-reverse; justify-content: flex-start !important; align-items: flex-start; text-align: left !important; gap: 10px !important; }
         .student-photo-block { position:static; margin:0 auto 15px; display:flex; flex-direction:column; align-items:center; }
-        .student-photo-hall-block { position: absolute; top: 20px; left: 20px; display: flex; flex-direction: column; align-items: center; }
-        .qr-block { position: absolute; top: 20px; right: 20px; display: flex; flex-direction: column; align-items: center; }
+        .student-photo-hall-block { position: absolute; top: 20px; left: 20px; right: auto; display: flex; flex-direction: column; align-items: center; margin: 0;}
+        .qr-block { position: absolute; top: 20px; right: 20px; left: auto; display: flex; flex-direction: column; align-items: center; margin: 0;}
+        .student-info-box { position: relative; margin-top: 150px !important; margin-right: 0 !important; width: 100%; }
     }
     .photo-remove-btn {margin-top:10px; padding:5px 10px; background:#dc3545; color:white; border:none; border-radius:5px; cursor:pointer; display:none;}
     .file-upload-container.dragover {background:rgba(193,154,63,0.2); border-color:var(--dark-green);}
